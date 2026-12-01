@@ -12,7 +12,7 @@ export async function register() {
     const { rotatePin } = await import("./app/lib/rotatePin");
 
     cron.schedule(
-        "* */2 * * *",
+        "0 */2 * * *",
         async () => {
             console.log("[cron] firing");
             try {
